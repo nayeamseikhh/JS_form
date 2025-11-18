@@ -1,0 +1,59 @@
+.main_div {
+  display: flex;
+  gap: 500px;
+  padding: 50px;
+}
+.box {
+  align-items: center;
+  height: 600px;
+  width: 600px;
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-top: 50px;
+  box-shadow: 5px 5px 15px rgb(250, 246, 246);
+  background-color: rgb(3, 24, 88);
+}
+.input_box {
+  background-color: transparent;
+  color: white;
+  border-color: wheat;
+  padding: 10px;
+  width: 200px;
+  border-radius: 5px;
+  box-shadow: 5px 5px 10px gray;
+  margin-top: 25px;
+}
+
+.custom_label {
+  font-size: 25px;
+  font-weight: 700;
+}
+button {
+  font-weight: 700;
+  font-size: 18px;
+  padding: 10px;
+  width: 100px;
+  border: 1px solid white;
+  color: white;
+  border-radius: 5px;
+  margin-top: 50px;
+  box-shadow: 5px 5px 15px rgb(250, 246, 246);
+  background-color: rgb(3, 24, 88);
+}
+#ShowResultBox {
+  align-items: center;
+  height: 600px;
+  width: 600px;
+  border: 1px solid white;
+  border-radius: 5px;
+  text-align: start;
+  padding: 50px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 50px;
+  box-shadow: 5px 5px 15px rgb(250, 246, 246);
+  background-color: rgb(3, 24, 88);
+}
+.demo {
+  text-shadow: 5px 5px 20px white;
+}

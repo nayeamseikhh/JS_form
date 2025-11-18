@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body style="background-color: rgb(133, 50, 20); color: white">
+    <div class="main_div">
+      <div class="box" style="text-align: center">
+        <h1 class="demo">Put Your Information Here</h1>
+        <form name="form" onsubmit="return validform()">
+          <label class="custom_label" for="">Full Name : </label>
+          <input type="text" name="fullName" class="input_box" /> <br />
+          <label class="custom_label" for="">Password : </label>
+          <input type="password" name="password" class="input_box" /><br />
+          <label class="custom_label" for="">Email : </label>
+          <input type="email" name="email" class="input_box" /> <br />
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <div id="ShowResultBox">
+        <h1 class="demo" style="text-align: center">
+          Put Your Information Here
+        </h1>
+        <h1>FirstName: <span id="fullname"></span></h1>
+        <h1>Password: <span id="password"></span></h1>
+        <h1>Email: <span id="email"></span></h1>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
